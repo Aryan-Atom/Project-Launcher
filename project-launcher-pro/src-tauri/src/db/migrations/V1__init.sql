@@ -1,0 +1,1 @@
+-- Phase 03 — Initial schema (placeholder; implement during database layer phase)

@@ -1,0 +1,9 @@
+pub mod database;
+pub mod git;
+pub mod ide_detector;
+pub mod launcher;
+pub mod project_detector;
+pub mod scanner;
+pub mod settings;
+pub mod thumbnail;
+pub mod watcher;
